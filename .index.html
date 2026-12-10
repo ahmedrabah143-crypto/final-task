@@ -1,0 +1,1025 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#080b16">
+
+<title>BEYOND AI | The Future Is Learning</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root{
+
+  --bg:#080b16;
+
+  --panel:#11182a;
+
+  --panel2:#151e33;
+
+  --text:#f4f6ff;
+
+  --muted:#a1abc4;
+
+  --accent:#8b7cff;
+
+  --cyan:#55d9f5;
+
+  --border:rgba(255,255,255,.10);
+
+}
+
+body.light{
+
+  --bg:#f4f6ff;
+
+  --panel:#fff;
+
+  --panel2:#e9edff;
+
+  --text:#11182a;
+
+  --muted:#5d6680;
+
+  --border:rgba(0,0,0,.10);
+
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+html{scroll-behavior:smooth}
+
+body{
+
+  background:var(--bg);
+
+  color:var(--text);
+
+  font-family:'DM Sans',sans-serif;
+
+  line-height:1.7;
+
+  transition:.3s;
+
+  overflow-x:hidden;
+
+}
+
+a{color:inherit;text-decoration:none}
+
+button{font:inherit;cursor:pointer}
+
+.container{width:min(1120px,90%);margin:auto}
+
+nav{
+
+  position:fixed;top:0;width:100%;z-index:100;
+
+  background:rgba(8,11,22,.78);
+
+  backdrop-filter:blur(18px);
+
+  border-bottom:1px solid var(--border);
+
+}
+
+body.light nav{background:rgba(244,246,255,.82)}
+
+.nav-inner{
+
+  height:72px;display:flex;align-items:center;
+
+  justify-content:space-between;
+
+}
+
+.logo{font-family:'Space Grotesk';font-size:22px;font-weight:700}
+
+.logo span{color:var(--accent)}
+
+.nav-links{display:flex;gap:25px;font-size:13px;color:var(--muted)}
+
+.nav-links a:hover{color:var(--cyan)}
+
+.theme{
+
+  background:var(--panel2);color:var(--text);
+
+  border:1px solid var(--border);padding:9px 13px;border-radius:12px;
+
+}
+
+.hero{
+
+  min-height:750px;padding:150px 0 100px;
+
+  display:grid;grid-template-columns:1.1fr .9fr;
+
+  align-items:center;gap:40px;position:relative;
+
+}
+
+.eyebrow{
+
+  color:var(--cyan);font-size:12px;letter-spacing:3px;
+
+  font-weight:700;text-transform:uppercase;
+
+}
+
+h1{
+
+  font-family:'Space Grotesk';font-size:clamp(48px,7vw,86px);
+
+  line-height:1.02;letter-spacing:-4px;margin:22px 0;
+
+}
+
+.gradient{
+
+  background:linear-gradient(100deg,#8b7cff,#55d9f5);
+
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+
+}
+
+.hero p{color:var(--muted);max-width:530px;font-size:17px}
+
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+
+.btn{
+
+  padding:13px 21px;border-radius:12px;border:1px solid var(--border);
+
+  background:var(--panel2);color:var(--text);font-weight:700;
+
+  transition:.25s;
+
+}
+
+.btn.primary{background:linear-gradient(100deg,#7667ed,#477ce9);border:0;color:white}
+
+.btn:hover{transform:translateY(-4px);box-shadow:0 12px 30px #7466ed30}
+
+.visual{display:grid;place-items:center;min-height:390px;position:relative}
+
+.orbit{
+
+  width:290px;height:290px;border:1px solid #8b7cff66;
+
+  border-radius:50%;display:grid;place-items:center;
+
+  position:relative;animation:spin 22s linear infinite;
+
+  box-shadow:0 0 65px #8b7cff18,inset 0 0 60px #55d9f510;
+
+}
+
+.orbit:before,.orbit:after{
+
+  content:"";position:absolute;border:1px solid #55d9f555;border-radius:50%;
+
+}
+
+.orbit:before{inset:25px}
+
+.orbit:after{inset:-28px;border-style:dashed;opacity:.5}
+
+.core{
+
+  width:145px;height:145px;border-radius:50%;
+
+  background:radial-gradient(circle at 35% 30%,#d2caff,#7765ef 42%,#202c68 78%);
+
+  box-shadow:0 0 50px #8b7cffaa,0 0 100px #55d9f555;
+
+  display:grid;place-items:center;font-size:48px;
+
+  animation:pulse 3s ease-in-out infinite;
+
+}
+
+.dot{
+
+  position:absolute;width:13px;height:13px;border-radius:50%;
+
+  background:var(--cyan);box-shadow:0 0 18px var(--cyan);
+
+}
+
+.dot.one{top:30px;left:45px}
+
+.dot.two{right:0;bottom:85px;background:#b49aff}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+
+@keyframes pulse{50%{transform:scale(1.09);filter:brightness(1.2)}}
+
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+section{padding:95px 0}
+
+.section-head{max-width:650px;margin-bottom:40px}
+
+.section-head h2{
+
+  font:700 clamp(32px,5vw,48px)/1.15 'Space Grotesk';
+
+  margin:12px 0;
+
+}
+
+.section-head p{color:var(--muted)}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+
+.card{
+
+  background:var(--panel);border:1px solid var(--border);
+
+  border-radius:20px;padding:25px;transition:.3s;
+
+}
+
+.card:hover{transform:translateY(-7px);border-color:#8b7cff88}
+
+.card .icon{font-size:30px;margin-bottom:15px}
+
+.card h3{font:600 20px 'Space Grotesk';margin-bottom:9px}
+
+.card p{color:var(--muted);font-size:14px}
+
+.timeline{border-left:2px solid #8b7cff66;margin-left:10px;padding-left:28px}
+
+.event{position:relative;padding:0 0 32px}
+
+.event:before{
+
+  content:"";position:absolute;left:-36px;top:8px;
+
+  width:14px;height:14px;background:var(--accent);border-radius:50%;
+
+  box-shadow:0 0 15px var(--accent);
+
+}
+
+.year{color:var(--cyan);font-weight:700;font-size:13px}
+
+.event h3{font-size:19px;margin:4px 0}
+
+.event p{color:var(--muted);font-size:14px}
+
+.lab{
+
+  background:linear-gradient(130deg,#171c3b,#101a2c);
+
+  border:1px solid #8b7cff55;border-radius:25px;padding:35px;
+
+}
+
+.lab p{color:#c1c9e2}
+
+.lab-output{
+
+  background:#080d1c;border:1px solid #ffffff20;
+
+  border-radius:15px;padding:20px;margin-top:22px;
+
+  min-height:90px;color:#8de7ff;
+
+}
+
+.lab-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+
+.quiz-question{font-size:20px;font-weight:700;margin-bottom:20px}
+
+.quiz-options{display:grid;gap:10px}
+
+.quiz-options button{
+
+  text-align:left;padding:14px 17px;border-radius:12px;
+
+  background:var(--panel2);border:1px solid var(--border);
+
+  color:var(--text);
+
+}
+
+.quiz-options button:hover{border-color:var(--accent)}
+
+#quizResult{margin-top:15px;color:var(--cyan);font-weight:700}
+
+.progress{
+
+  position:fixed;top:0;left:0;height:3px;width:0%;
+
+  background:linear-gradient(90deg,#8b7cff,#55d9f5);z-index:200;
+
+}
+
+footer{
+
+  padding:70px 0 35px;text-align:center;
+
+  border-top:1px solid var(--border);
+
+}
+
+.signature{
+
+  font-family:'Space Grotesk';font-size:clamp(28px,5vw,48px);
+
+  font-weight:700;margin:12px 0;
+
+}
+
+.signature span{color:var(--cyan)}
+
+.credit{color:var(--muted);font-size:13px;letter-spacing:2px}
+
+.reveal{opacity:0;transform:translateY(25px);transition:.7s}
+
+.reveal.show{opacity:1;transform:translateY(0)}
+
+.small{font-size:12px;color:var(--muted);margin-top:25px}
+
+@media(max-width:800px){
+
+  .hero{grid-template-columns:1fr;text-align:center;padding-top:125px}
+
+  .hero p{margin:auto}
+
+  .actions{justify-content:center}
+
+  .visual{min-height:330px}
+
+  .orbit{width:230px;height:230px}
+
+  .core{width:115px;height:115px}
+
+  .cards{grid-template-columns:1fr}
+
+  .nav-links{display:none}
+
+  section{padding:70px 0}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="progress" id="progress"></div>
+
+<nav>
+
+  <div class="container nav-inner">
+
+    <a class="logo" href="#">BEYOND<span>/</span>AI</a>
+
+    <div class="nav-links">
+
+      <a href="#about">About</a>
+
+      <a href="#timeline">History</a>
+
+      <a href="#applications">Applications</a>
+
+      <a href="#lab">AI Lab</a>
+
+      <a href="#quiz">Quiz</a>
+
+    </div>
+
+    <button class="theme" id="themeBtn">☀ / ☾</button>
+
+  </div>
+
+</nav>
+
+<header class="container hero">
+
+  <div class="reveal">
+
+    <div class="eyebrow">Exploring Tomorrow · 2026</div>
+
+    <h1>BEYOND<br><span class="gradient">ARTIFICIAL</span><br>INTELLIGENCE.</h1>
+
+    <p>
+
+      Discover how artificial intelligence is changing our world,
+
+      transforming industries, and shaping the future of humanity.
+
+    </p>
+
+    <div class="actions">
+
+      <button class="btn primary" id="welcomeBtn">Explore the Future →</button>
+
+      <a class="btn" href="#about">Discover More</a>
+
+    </div>
+
+  </div>
+
+  <div class="visual reveal">
+
+    <div class="orbit">
+
+      <div class="core">✦</div>
+
+      <div class="dot one"></div>
+
+      <div class="dot two"></div>
+
+    </div>
+
+  </div>
+
+</header>
+
+<main>
+
+<section id="about">
+
+  <div class="container">
+
+    <div class="section-head reveal">
+
+      <div class="eyebrow">01 — Understanding AI</div>
+
+      <h2>What is <span class="gradient">Artificial Intelligence?</span></h2>
+
+      <p>
+
+        Artificial Intelligence is a field of computer science that focuses
+
+        on creating systems capable of performing tasks that usually require
+
+        human intelligence, such as learning, reasoning, and problem-solving.
+
+      </p>
+
+    </div>
+
+    <div class="cards">
+
+      <article class="card reveal">
+
+        <div class="icon">🧠</div>
+
+        <h3>Machine Learning</h3>
+
+        <p>Systems learn patterns from data and improve their performance without being explicitly programmed for every task.</p>
+
+      </article>
+
+      <article class="card reveal">
+
+        <div class="icon">💬</div>
+
+        <h3>Natural Language</h3>
+
+        <p>Technology that helps computers understand, interpret, and generate human language.</p>
+
+      </article>
+
+      <article class="card reveal">
+
+        <div class="icon">👁️</div>
+
+        <h3>Computer Vision</h3>
+
+        <p>AI systems analyze images and videos to recognize objects, scenes, and useful information.</p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="timeline">
+
+  <div class="container">
+
+    <div class="section-head reveal">
+
+      <div class="eyebrow">02 — A Brief History</div>
+
+      <h2>The Journey of <span class="gradient">AI</span></h2>
+
+      <p>From an ambitious scientific idea to a technology used around the world.</p>
+
+    </div>
+
+    <div class="timeline reveal">
+
+      <div class="event">
+
+        <div class="year">1950</div>
+
+        <h3>The Turing Test</h3>
+
+        <p>Alan Turing introduced a famous question about whether machines can demonstrate intelligent behavior.</p>
+
+      </div>
+
+      <div class="event">
+
+        <div class="year">1956</div>
+
+        <h3>The Birth of AI</h3>
+
+        <p>The Dartmouth workshop helped establish artificial intelligence as a research field.</p>
+
+      </div>
+
+      <div class="event">
+
+        <div class="year">1997</div>
+
+        <h3>Deep Blue</h3>
+
+        <p>IBM's chess computer defeated world champion Garry Kasparov in a match.</p>
+
+      </div>
+
+      <div class="event">
+
+        <div class="year">2012</div>
+
+        <h3>Deep Learning Breakthrough</h3>
+
+        <p>Deep neural networks achieved major success in image recognition competitions.</p>
+
+      </div>
+
+      <div class="event">
+
+        <div class="year">2020s</div>
+
+        <h3>The Generative AI Era</h3>
+
+        <p>AI tools became widely accessible for writing, coding, creating images, and solving problems.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="applications">
+
+  <div class="container">
+
+    <div class="section-head reveal">
+
+      <div class="eyebrow">03 — Real World Impact</div>
+
+      <h2>AI is Everywhere.</h2>
+
+      <p>Artificial intelligence is already influencing many parts of everyday life.</p>
+
+    </div>
+
+    <div class="cards">
+
+      <article class="card reveal">
+
+        <div class="icon">🏥</div>
+
+        <h3>Healthcare</h3>
+
+        <p>Supporting medical image analysis, research, and clinical decision-making.</p>
+
+      </article>
+
+      <article class="card reveal">
+
+        <div class="icon">🎓</div>
+
+        <h3>Education</h3>
+
+        <p>Personalized learning tools, language support, and interactive educational experiences.</p>
+
+      </article>
+
+      <article class="card reveal">
+
+        <div class="icon">🏦</div>
+
+        <h3>Finance</h3>
+
+        <p>Fraud detection, risk analysis, and automated customer support.</p>
+
+      </article>
+
+      <article class="card reveal">
+
+        <div class="icon">🚗</div>
+
+        <h3>Transportation</h3>
+
+        <p>Traffic prediction, driver assistance, and autonomous vehicle research.</p>
+
+      </article>
+
+      <article class="card reveal">
+
+        <div class="icon">🎨</div>
+
+        <h3>Creative Industries</h3>
+
+        <p>Helping creators explore ideas and produce text, images, music, and video.</p>
+
+      </article>
+
+      <article class="card reveal">
+
+        <div class="icon">🌱</div>
+
+        <h3>Agriculture</h3>
+
+        <p>Monitoring crops, analyzing soil, and supporting smarter resource management.</p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="lab">
+
+  <div class="container">
+
+    <div class="section-head reveal">
+
+      <div class="eyebrow">04 — Interactive Experience</div>
+
+      <h2>Enter the <span class="gradient">AI Lab.</span></h2>
+
+      <p>Try a small interactive demonstration of how an AI assistant might respond to a prompt.</p>
+
+    </div>
+
+    <div class="lab reveal">
+
+      <h3>AI Prompt Simulator</h3>
+
+      <p>Choose a prompt and watch the simulated response.</p>
+
+      <div class="lab-buttons">
+
+        <button class="btn primary" onclick="runAI('Explain artificial intelligence in one sentence.')">Explain AI</button>
+
+        <button class="btn" onclick="runAI('Give me an idea for a future technology.')">Future Idea</button>
+
+        <button class="btn" onclick="runAI('How can students use AI responsibly?')">Study Advice</button>
+
+      </div>
+
+      <div class="lab-output" id="labOutput">Your AI response will appear here...</div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="challenges">
+
+  <div class="container">
+
+    <div class="section-head reveal">
+
+      <div class="eyebrow">05 — Looking Ahead</div>
+
+      <h2>Opportunities & Challenges</h2>
+
+      <p>AI creates exciting possibilities, but responsible development matters.</p>
+
+    </div>
+
+    <div class="cards">
+
+      <article class="card reveal">
+
+        <div class="icon">🚀</div>
+
+        <h3>Opportunities</h3>
+
+        <p>Scientific discovery, improved productivity, accessibility, and new ways to solve complex problems.</p>
+
+      </article>
+
+      <article class="card reveal">
+
+        <div class="icon">⚖️</div>
+
+        <h3>Ethical Concerns</h3>
+
+        <p>Bias, privacy, misinformation, transparency, and accountability need careful attention.</p>
+
+      </article>
+
+      <article class="card reveal">
+
+        <div class="icon">🤝</div>
+
+        <h3>Human Responsibility</h3>
+
+        <p>People must guide AI development and make sure these systems serve society responsibly.</p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="quiz">
+
+  <div class="container">
+
+    <div class="section-head reveal">
+
+      <div class="eyebrow">06 — Test Your Knowledge</div>
+
+      <h2>Quick AI <span class="gradient">Challenge.</span></h2>
+
+      <p>Choose the correct answer to test what you have learned.</p>
+
+    </div>
+
+    <div class="card reveal">
+
+      <div class="quiz-question" id="question">What does AI stand for?</div>
+
+      <div class="quiz-options" id="options">
+
+        <button onclick="answer(0)">Artificial Intelligence</button>
+
+        <button onclick="answer(1)">Automatic Internet</button>
+
+        <button onclick="answer(2)">Advanced Information</button>
+
+      </div>
+
+      <div id="quizResult"></div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="sources">
+
+  <div class="container">
+
+    <div class="section-head reveal">
+
+      <div class="eyebrow">07 — Learn More</div>
+
+      <h2>Research & References</h2>
+
+      <p>Explore trusted educational resources to continue learning about artificial intelligence.</p>
+
+    </div>
+
+    <div class="cards">
+
+      <article class="card reveal">
+
+        <h3>Stanford AI Index</h3>
+
+        <p>Research and reports on AI trends, development, and impact.</p>
+
+        <a class="gradient" href="https://aiindex.stanford.edu/" target="_blank">Visit Resource ↗</a>
+
+      </article>
+
+      <article class="card reveal">
+
+        <h3>IBM: What is AI?</h3>
+
+        <p>An introduction to artificial intelligence and its applications.</p>
+
+        <a class="gradient" href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank">Visit Resource ↗</a>
+
+      </article>
+
+      <article class="card reveal">
+
+        <h3>UNESCO: AI</h3>
+
+        <p>Information about responsible and ethical artificial intelligence.</p>
+
+        <a class="gradient" href="https://www.unesco.org/en/artificial-intelligence" target="_blank">Visit Resource ↗</a>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+
+  <div class="container">
+
+    <div class="eyebrow">The Mind Behind The Project</div>
+
+    <div class="signature">Ahmed <span>Rabah.</span></div>
+
+    <div class="credit">CREATED & DESIGNED BY AHMED RABAH</div>
+
+    <p class="small">Delta Higher Institute for Management and Information Systems – Mansoura</p>
+
+    <p class="small">Second Year · AI Research Website · Final Task 2026</p>
+
+    <p class="small">BEYOND / AI — The Future Is Learning.</p>
+
+  </div>
+
+</footer>
+
+<script>
+
+const welcomeBtn=document.getElementById('welcomeBtn');
+
+welcomeBtn.addEventListener('click',()=>{
+
+  alert('Welcome to BEYOND AI! Your journey into the future starts now.');
+
+  document.getElementById('about').scrollIntoView({behavior:'smooth'});
+
+});
+
+document.getElementById('themeBtn').addEventListener('click',()=>{
+
+  document.body.classList.toggle('light');
+
+});
+
+function runAI(prompt){
+
+  const output=document.getElementById('labOutput');
+
+  const responses={
+
+    'Explain artificial intelligence in one sentence.':
+
+    'Artificial Intelligence is technology that enables machines to perform tasks that typically require human intelligence.',
+
+    'Give me an idea for a future technology.':
+
+    'Imagine a smart personal learning assistant that adapts lessons to each student and helps them learn at their own pace.',
+
+    'How can students use AI responsibly?':
+
+    'Students can use AI to explore ideas, understand difficult topics, and practice skills while checking information and doing their own thinking.'
+
+  };
+
+  output.textContent='Analyzing prompt...';
+
+  setTimeout(()=>{output.textContent=responses[prompt]},650);
+
+}
+
+let score=0;
+
+let current=0;
+
+const questions=[
+
+ {q:'What does AI stand for?',o:['Artificial Intelligence','Automatic Internet','Advanced Information'],a:0},
+
+ {q:'Which field helps computers understand images?',o:['Accounting','Computer Vision','Web Hosting'],a:1},
+
+ {q:'Which year is associated with the Dartmouth AI workshop?',o:['1956','1997','2012'],a:0}
+
+];
+
+function loadQuestion(){
+
+ const item=questions[current];
+
+ document.getElementById('question').textContent=item.q;
+
+ document.getElementById('options').innerHTML='';
+
+ item.o.forEach((choice,index)=>{
+
+   const button=document.createElement('button');
+
+   button.textContent=choice;
+
+   button.onclick=()=>answer(index);
+
+   document.getElementById('options').appendChild(button);
+
+ });
+
+ document.getElementById('quizResult').textContent='';
+
+}
+
+function answer(choice){
+
+ const item=questions[current];
+
+ const result=document.getElementById('quizResult');
+
+ if(choice===item.a){
+
+   score++;
+
+   result.textContent='Correct answer! Well done.';
+
+ }else{
+
+   result.textContent='Not quite! The correct answer is: '+item.o[item.a];
+
+ }
+
+ current++;
+
+ setTimeout(()=>{
+
+   if(current<questions.length){
+
+     loadQuestion();
+
+   }else{
+
+     document.getElementById('question').textContent='Challenge Completed!';
+
+     document.getElementById('options').innerHTML='';
+
+     result.textContent='Your score: '+score+' / '+questions.length+'. Great job!';
+
+     const restart=document.createElement('button');
+
+     restart.className='btn primary';
+
+     restart.textContent='Try Again';
+
+     restart.onclick=()=>{score=0;current=0;loadQuestion()};
+
+     document.getElementById('options').appendChild(restart);
+
+   }
+
+ },1200);
+
+}
+
+const observer=new IntersectionObserver(entries=>{
+
+ entries.forEach(entry=>{
+
+   if(entry.isIntersecting)entry.target.classList.add('show');
+
+ });
+
+},{threshold:.12});
+
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+window.addEventListener('scroll',()=>{
+
+ const total=document.documentElement.scrollHeight-window.innerHeight;
+
+ document.getElementById('progress').style.width=(window.scrollY/total*100)+'%';
+
+});
+
+</script>
+
+</body>
+
+</html>
